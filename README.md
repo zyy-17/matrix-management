@@ -292,11 +292,11 @@ mvn spring-boot:run
 
 | 方法 | 路径 | 说明 |
 |------|------|------|
-| GET | `/depts` | 分页查询部门列表 |
-| GET | `/depts/list` | 查询全部部门 |
-| POST | `/depts` | 新增部门 |
-| PUT | `/depts` | 修改部门 |
-| DELETE | `/depts?id={id}` | 删除部门 |
+| GET | `/depts` | 查询全部部门 |
+| GET | `/depts/{id}` | 按 ID 查询部门详情 |
+| POST | `/depts` | 新增部门 🔒 |
+| PUT | `/depts` | 修改部门 🔒 |
+| DELETE | `/depts?id={id}` | 删除部门 🔒 |
 
 ### 员工管理 `/emps`
 
@@ -316,8 +316,8 @@ mvn spring-boot:run
 | GET | `/clazzs` | 多条件分页查询班级 |
 | GET | `/clazzs/list` | 查询全部班级 |
 | POST | `/clazzs` | 新增班级 🔒 |
-| PUT | `/clazzs` | 修改班级信息 |
-| DELETE | `/clazzs/{id}` | 删除班级 |
+| PUT | `/clazzs` | 修改班级信息 🔒 |
+| DELETE | `/clazzs/{id}` | 删除班级 🔒 |
 | GET | `/clazzs/{id}` | 查询班级详情 |
 
 ### 学员管理 `/students`
@@ -340,17 +340,17 @@ mvn spring-boot:run
 | GET | `/report/studentDegreeData` | 学员学历人数统计 |
 | GET | `/report/studentCountData` | 各班级学员人数统计 |
 
-### 文件上传 `/upload`
+### 文件上传 `/api`
 
 | 方法 | 路径 | 说明 |
 |------|------|------|
-| POST | `/upload` | 上传图片到阿里云 OSS |
+| POST | `/api/upload` | 上传图片到阿里云 OSS |
 
 ### 操作日志 `/log`
 
 | 方法 | 路径 | 说明 |
 |------|------|------|
-| GET | `/log` | 分页查询操作日志 |
+| GET | `/log/page` | 分页查询操作日志 |
 
 > 🔒 表示该接口使用 `@Log` 注解，操作自动记录到日志表
 
@@ -387,7 +387,7 @@ mvn spring-boot:run
 
 ## 许可
 
-[MIT License](LICENSE)
+本项目采用 MIT 开源许可协议
 
 ---
 
