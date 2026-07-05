@@ -3,6 +3,8 @@ target/
 *.class
 *.jar
 *.war
+*.nar
+*.ear
 
 # === IDE ===
 .idea/
@@ -13,6 +15,21 @@ target/
 
 # === Logs ===
 *.log
+
+# === Package Files ===
+*.zip
+*.tar.gz
+*.rar
+
+# === JVM crash logs ===
+hs_err_pid*
+replay_pid*
+
+# === Mobile Tools for Java (J2ME) ===
+.mtj.tmp/
+
+# === BlueJ files ===
+*.ctxt
 
 # === Claude Code ===
 .claude/
